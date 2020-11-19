@@ -53,3 +53,12 @@
 **1.1. Objetivo**
 
 Este documento pretende mostrar al usuario el manejo del aplicativo el cual se ha diseñado a la empresa Doña Mariela.
+
+### **1.2. Participantes**
+
+| Nombre | Corredor López Karen Sofía | 
+| ------ |---------| 
+| **Rol** | Analista – DBA - Desarrollador | 
+| **Categoría Profesional** | Tecnólogo | 
+| **Responsabilidad** | Análisis de información, programación sistema de información, diseño web, desarrollador base de datos, implementación e instalación del sistema de información | 
+| **Información de contacto** | 3213829823 | 
