@@ -52,7 +52,7 @@
 
 **1.1. Objetivo**
 
-Este documento pretende mostrar al usuario el manejo del aplicativo el cual se ha diseñado a la empresa Doña Mariela.
+A continuación, se mostrará en el presente documento de la manera más clara y concisa el funcionamiento y manejo del aplicativo web, mediante este el usuario podrá adquirir conocimiento de las diferentes funciones del aplicativo.
 
 ### **1.2. Participantes**
 
@@ -62,3 +62,18 @@ Este documento pretende mostrar al usuario el manejo del aplicativo el cual se h
 | **Categoría Profesional** | Tecnólogo | 
 | **Responsabilidad** | Análisis de información, programación sistema de información, diseño web, desarrollador base de datos, implementación e instalación del sistema de información | 
 | **Información de contacto** | 3213829823 | 
+
+| Nombre | Paez Morón Deneb Sofía | 
+| ------ |---------| 
+| **Rol** | Desarrollador-Programador | 
+| **Categoría Profesional** | Tecnólogo | 
+| **Responsabilidad** | Análisis de información, programación sistema de información, diseño web, desarrollador base de datos, implementación e instalación del sistema de información | 
+| **Información de contacto** | 3177581336| 
+
+| Nombre | Neiza Aguilera Angie Vanessa | 
+| ------ |---------| 
+| **Rol** | Diseñador web | 
+| **Categoría Profesional** | Tecnólogo | 
+| **Responsabilidad** | Análisis de información, programación sistema de información, diseño web, desarrollador base de datos, implementación e instalación del sistema de información | 
+| **Información de contacto** | 3204197289 | 
+
