@@ -4,11 +4,9 @@
 
 **1. Introducción**
 
-1.1. Propósito
+1.1. Objetivos
 
-1.2. Objetivos
-
-1.3. Participantes
+1.2. Participantes
 
 **2. Manual de usuario Rol Administrador**
 
@@ -47,4 +45,6 @@
 4.1.7. Productos recientes 
 
 **5.1. Glosario**
+
+
 
