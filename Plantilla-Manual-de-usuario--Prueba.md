@@ -2,10 +2,49 @@
 
 ### **Tabla de contenido**
 
-1. Introducción
+**1. Introducción**
 
 1.1. Propósito
 
-1.2. Alcance
+1.2. Objetivos
 
-2. Características principales
+1.3. Participantes
+
+**2. Manual de usuario Rol Administrador**
+
+**2.1. Inicio de sesión**
+
+2.1.1 . Alerta de error al iniciar sesión
+
+**2.2. Dashboard**
+
+**2.3. Perfil del usuario**
+
+2.3.1 Configuración foto de usuario
+
+2.3.2 Alerta de error al cambiar foto de perfil
+
+**3.1. Editar cuenta de usuario**
+
+3.1.1. Cambio de contraseña
+
+3.1.2. Error de alerta Cambio de contraseña
+
+**4.1. Página principal**
+
+4.1.1 Cantidad de usuarios
+
+4.1.2 Numero de categorías
+
+4.1.3 Cantidad de productos
+
+4.1.4. Cantidad de ventas
+
+4.1.5. Productos más vendidos 
+
+4.1.6. Ultimas ventas
+
+4.1.7. Productos recientes 
+
+**5.1. Glosario**
+
