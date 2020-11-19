@@ -77,3 +77,9 @@ A continuación, se mostrará en el presente documento de la manera más clara y
 | **Responsabilidad** | Análisis de información, programación sistema de información, diseño web, desarrollador base de datos, implementación e instalación del sistema de información | 
 | **Información de contacto** | 3204197289 | 
 
+### **2. Manual de usuario Rol Administrador**
+
+**2.1. Inicio de sesión**
+
+El aplicativo mostrara al usuario la página de login en donde ingresara su nombre de usuario y contraseña.
+
