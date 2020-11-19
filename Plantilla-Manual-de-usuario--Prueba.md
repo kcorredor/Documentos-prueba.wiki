@@ -45,6 +45,11 @@
 4.1.7. Productos recientes 
 
 **5.1. Glosario**
+***
 
 
+### **1. Introducción**
 
+**1.1. Objetivo**
+
+Este documento pretende mostrar al usuario el manejo del aplicativo el cual se ha diseñado a la empresa Doña Mariela.
