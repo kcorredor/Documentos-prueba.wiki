@@ -103,4 +103,19 @@ El aplicativo mostrara al usuario la página de login en donde ingresara su nomb
 
 **COMO FUNCIONA UN APLICATIVO WEB**
 
-![](https://www.youtube.com/watch?v=8zQqHII2840)
+[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://www.youtube.com/watch?v=8zQqHII2840)
+
+**4.1.6. Ultimas ventas**
+
+[![Watch the video](http://img.youtube.com/vi/NxYITudzHlc/0.jpg)](https://youtu.be/AlLVIz6MFk0)
+
+**Glosario**
+
+![](https://imgv2-1-f.scribdassets.com/img/document/385373717/original/b1fad42c6f/1604066706?v=1)
+
+** Manual Técnico**
+
+Un manual técnico es aquel que va dirigido a un público con conocimientos técnicos sobre algún área.
+La documentación de proyectos es importante para identificar mas fácilmente los aspectos y características que forman parte de un proyecto. Una adecuada documentación le proporciona identidad y "personalidad" a un proyecto, de manera que los usuarios irresponsables del mismo podrán reconocer mas fácilmente las ventajas y desventajas, características y funcionalidades, funciones y ventajas, así como costos y beneficios que impliquen el desarrollo del proyecto
+
+
