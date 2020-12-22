@@ -83,3 +83,24 @@ A continuación, se mostrará en el presente documento de la manera más clara y
 
 El aplicativo mostrara al usuario la página de login en donde ingresara su nombre de usuario y contraseña.
 
+![](https://www.revisitclass.com/wp-content/uploads/2019/10/login_form_dp-1024x547.png)
+
+**2.1.1 . Alerta de error al iniciar sesión**
+
+![](https://mvkoen.com/wp-content/uploads/2015/11/como-cambiar-el-mensaje-de-error-de-inicio-de-sesion-en-wordpress.png)
+
+**2.2. Dashboard**
+
+![](https://i.ytimg.com/vi/v-HppT2KDC4/maxresdefault.jpg)
+
+**2.3.1 Configuración foto de usuario**
+
+![](https://ml2xarxb045e.i.optimole.com/dBBaRYI-8_4hhRXY/w:auto/h:auto/q:75/https://bitacoraweb.com.ve/wp-content/uploads/2020/08/Img-herramienta-inmobiliaria-vista-mi-perfil.jpg)
+
+**4.1.3 Cantidad de productos**
+
+![](https://www.productividapp.com/wp-content/uploads/2018/11/actividad.png)
+
+**COMO FUNCIONA UN APLICATIVO WEB**
+
+![](https://www.youtube.com/watch?v=8zQqHII2840)
