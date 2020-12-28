@@ -46,6 +46,7 @@
 
   9.1 Revisar resumen del sobre.
 
+**10. Instructivo video creación del sobre**
 
 ***
 
@@ -171,3 +172,6 @@ Por ultimo se revisa el resumen del sobre, si todo está Ok , dar clic en el bot
 
 ![](https://github.com/kcorredor/Documentos-prueba/blob/main/paso11.png)
 
+## 10. Instructivo video creación del sobre
+
+[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://youtu.be/aC_FAAdGbWg)
