@@ -113,9 +113,47 @@ A continuación, se mostrará en el presente documento de la manera más clara y
 </table>
 <br>
 
-## **2. Manual de usuario Rol Administrador**
-
+## **2. Manual de usuario Rol Administrador** <br><br>
 **2.1. Inicio de sesión**
+<br>
+
+El aplicativo mostrara al usuario la página de login en donde ingresara su nombre de usuario y contraseña.
+
+![](https://www.revisitclass.com/wp-content/uploads/2019/10/login_form_dp-1024x547.png)
+<br>
+**2.1.1 . Alerta de error al iniciar sesión**
+
+![](https://mvkoen.com/wp-content/uploads/2015/11/como-cambiar-el-mensaje-de-error-de-inicio-de-sesion-en-wordpress.png)
+<br>
+**2.2. Dashboard**
+
+![](https://i.ytimg.com/vi/v-HppT2KDC4/maxresdefault.jpg)
+<br>
+**2.3.1 Configuración foto de usuario**
+
+![](https://ml2xarxb045e.i.optimole.com/dBBaRYI-8_4hhRXY/w:auto/h:auto/q:75/https://bitacoraweb.com.ve/wp-content/uploads/2020/08/Img-herramienta-inmobiliaria-vista-mi-perfil.jpg)
+<br>
+**4.1.3 Cantidad de productos**
+
+![](https://www.productividapp.com/wp-content/uploads/2018/11/actividad.png)
+<br>
+**COMO FUNCIONA UN APLICATIVO WEB**
+
+[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://www.youtube.com/watch?v=8zQqHII2840)
+<br>
+**4.1.6. Ultimas ventas**
+
+[![Watch the video](http://img.youtube.com/vi/NxYITudzHlc/0.jpg)](https://youtu.be/AlLVIz6MFk0)
+<br>
+**Glosario**
+
+![](https://imgv2-1-f.scribdassets.com/img/document/385373717/original/b1fad42c6f/1604066706?v=1)
+<br>
+**¿Que es un Manual Técnico?**
+
+Un manual técnico es aquel que va dirigido a un público con conocimientos técnicos sobre algún área.
+La documentación de proyectos es importante para identificar mas fácilmente los aspectos y características que forman parte de un proyecto. Una adecuada documentación le proporciona identidad y "personalidad" a un proyecto, de manera que los usuarios irresponsables del mismo podrán reconocer mas fácilmente las ventajas y desventajas, características y funcionalidades, funciones y ventajas, así como costos y beneficios que impliquen el desarrollo del proyecto
+
 
 </body>
 </html>
